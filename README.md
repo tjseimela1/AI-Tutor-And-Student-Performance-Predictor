@@ -1,4 +1,4 @@
-# Student AI Predictor – EduPulse
+EduPulse
 
 An AI-powered student performance prediction and tutoring system built using Python, FastAPI, Machine Learning and AI integration.
 
